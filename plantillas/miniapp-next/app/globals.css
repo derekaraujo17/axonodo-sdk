@@ -1,0 +1,141 @@
+/* Lo justo para que se lea bien en los dos temas de la anfitriona. */
+:root {
+  --fondo: #fdfcf9;
+  --tinta: #1e2928;
+  --apagado: #5f6b68;
+  --linea: #e0ddd4;
+  --boton: #ebe8e0;
+  --error: #b3261e;
+  color-scheme: light;
+}
+
+:root[data-tema="oscuro"] {
+  --fondo: #151a19;
+  --tinta: #edf2f0;
+  --apagado: #a3b0ad;
+  --linea: #2f3837;
+  --boton: #29302f;
+  --error: #f2b8b5;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+}
+
+.apagado {
+  color: var(--apagado);
+}
+
+.error {
+  color: var(--error);
+}
+
+.mono {
+  font-family: ui-monospace, "Cascadia Code", monospace;
+  font-size: 0.85em;
+  word-break: break-all;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 16px;
+  margin: 20px 0;
+  padding: 16px;
+  border: 1px solid var(--linea);
+  border-radius: 16px;
+}
+
+dt {
+  color: var(--apagado);
+}
+
+dd {
+  margin: 0;
+}
+
+.otra-app {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.otra-app input {
+  width: 9em;
+  font: inherit;
+  padding: 0 8px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+}
+
+.botones {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+button {
+  padding: 8px 16px;
+  border: 1px solid var(--linea);
+  border-radius: 999px;
+  background: var(--boton);
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.registro {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  font-family: ui-monospace, "Cascadia Code", monospace;
+  font-size: 0.8rem;
+}
+
+.registro li {
+  padding: 6px 0;
+  border-top: 1px solid var(--linea);
+  word-break: break-all;
+}
+
+h2 {
+  margin: 24px 0 4px;
+  font-size: 1.1rem;
+}
+
+.chico {
+  font-size: 0.85rem;
+}
+
+.sesion dl {
+  margin-top: 12px;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}

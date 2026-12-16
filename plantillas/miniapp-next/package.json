@@ -1,0 +1,30 @@
+{
+  "name": "miniapp-next",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Mini app de ejemplo: abre dentro de la anfitriona y habla con ella por el SDK.",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @axonodo/miniapp-sdk build && next dev -p 3001",
+    "build": "pnpm --filter @axonodo/miniapp-sdk build && next build",
+    "start": "next start -p 3001",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@axonodo/miniapp-sdk": "workspace:*",
+    "next": "^15.5.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.2.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.18.0",
+    "eslint-config-next": "^15.5.0",
+    "typescript": "^5.9.0"
+  }
+}

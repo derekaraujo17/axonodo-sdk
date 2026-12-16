@@ -1,0 +1,20 @@
+{
+  "name": "axonodo-sdk",
+  "private": true,
+  "license": "MIT",
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "pnpm --filter miniapp-next dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "verificar": "turbo run lint typecheck test"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "@axonodo/miniapp-sdk",
+  "version": "0.3.0",
+  "private": true,
+  "license": "MIT",
+  "description": "SDK para que una mini app hable con la anfitriona por postMessage.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/axonodo.d.ts",
+      "import": "./dist/axonodo.mjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@axonodo/config": "workspace:*",
+    "@axonodo/protocolo": "workspace:*",
+    "eslint": "^9.18.0",
+    "jsdom": "^26.1.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}

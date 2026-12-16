@@ -1,0 +1,10 @@
+packages:
+  - packages/*
+  - plantillas/*
+
+# pnpm 10 no corre los scripts de instalación de las dependencias salvo que se
+# permitan aquí: esbuild (lo usa tsup para construir el SDK) y las imágenes de Next.
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
+  - unrs-resolver

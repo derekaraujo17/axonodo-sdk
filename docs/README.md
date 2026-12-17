@@ -29,6 +29,8 @@ En esta guía, `<origen de Axonodo>` es el del entorno donde estés trabajando. 
 
 **Para entrar necesitas que te den acceso.** Mientras Axonodo está en pruebas, Google solo deja entrar a las cuentas que el equipo de Axonodo agregó a una lista; con otra verás un aviso de acceso bloqueado. Pide al equipo que agregue tu cuenta de Google y que te mande el enlace de la comunidad de pruebas, donde vas a abrir tu app.
 
+**Por ahora, registrar y publicar mini apps es solo del equipo de Axonodo.** Si no eres del equipo, pide que registren tu app y te inviten a su equipo: desde ahí la editas, la conectas y la pruebas en modo desarrollo, y alguien del equipo de Axonodo la publica cuando esté lista. Más adelante el registro se abrirá a todos.
+
 ## Lo que conviene entender primero
 
 - **La persona ya entró a Axonodo.** Tu app no le pide contraseña. Si necesitas saber quién es, llamas a `login()` y Axonodo le pregunta qué datos te da.
@@ -41,7 +43,7 @@ En esta guía, `<origen de Axonodo>` es el del entorno donde estés trabajando. 
 
 ### 1. Entra y regístrala
 
-Entra a Axonodo con tu cuenta de Google y abre **Desarrolladores → Registrar mini app**. Te pide:
+Entra a Axonodo con tu cuenta de Google y abre **Desarrolladores → Registrar mini app** (por ahora solo lo ve el equipo de Axonodo; ver arriba). Te pide:
 
 - **Nombre, slug y descripción.** El slug va en la dirección (`/c/<comunidad>/a/<slug>`), lleva de 3 a 40 minúsculas, números o guiones y no cambia nunca. La descripción, de 10 a 200 caracteres.
 - **Origen:** `https://tu-app.ejemplo.com`, exacto, sin ruta. Para probar puedes usar `http://localhost:<puerto>`, pero no se publica con él.

@@ -10,12 +10,11 @@ Si eres un agente que va a conectar una app a Axonodo, esto es lo esencial. Los 
 Son dos entornos separados, cada uno con sus credenciales. `<origen de Axonodo>` es el del entorno en uso; ponlo en una variable de entorno, no fijo en el código.
 
 ## Lo que la persona tiene que hacer (tú no puedes)
-0. Pedir al equipo de Axonodo que agregue su cuenta de Google a la lista de acceso y que le dé el enlace de la comunidad de pruebas.
-
+0. Pedir al equipo de Axonodo que agregue su cuenta de Google a la lista de acceso y que le dé el enlace de la comunidad de pruebas. Por ahora registrar y publicar es solo del equipo de Axonodo: si la persona no es del equipo, pide que registren la app y la inviten a su equipo.
 1. Entrar a Axonodo con su cuenta de Google y registrar la app en **Desarrolladores**: nombre, slug, origen, ruta de inicio, URL del aviso de privacidad, nivel de integración y datos que pide con su para qué.
 2. Darte el `clientId` y guardar el secreto en las variables de entorno del servidor. **Nunca le pidas que pegue el secreto en el chat ni lo escribas en un archivo versionado.**
 3. Abrir la app en modo desarrollo desde **Pruebas** y aceptar los diálogos de Axonodo.
-4. Publicar la versión y pedir a una comunidad que la instale.
+4. Publicar la versión (o pedir al equipo de Axonodo que la publique) y pedir a una comunidad que la instale.
 
 ## Lo que tú haces en el código
 
